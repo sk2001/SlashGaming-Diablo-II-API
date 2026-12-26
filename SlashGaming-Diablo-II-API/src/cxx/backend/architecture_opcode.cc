@@ -45,8 +45,8 @@
 
 #include "architecture_opcode.hpp"
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../../include/cxx/game_branch_type.hpp"
 
 namespace mapi {
@@ -62,7 +62,7 @@ OpCode ToOpcode(BranchType branch_type) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(branch_type)

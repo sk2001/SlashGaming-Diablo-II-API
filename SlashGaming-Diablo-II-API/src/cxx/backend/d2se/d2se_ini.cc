@@ -49,8 +49,8 @@
 
 #include <array>
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 #include "d2se_game_version.hpp"
 
 namespace d2::d2se::intern::d2se_ini {
@@ -72,7 +72,7 @@ GameVersion GetGameVersion() {
   );
 
   if (get_private_profile_string_result == kVersionStringCapacity - 1) {
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"D2SE_SETUP.ini Diablo II version string is invalid.",
         __FILEW__,
@@ -117,7 +117,7 @@ GameVersion GetGameVersion() {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           renderer_value

@@ -50,9 +50,8 @@
 #include <array>
 #include <string>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
-#include <mdc/wchar_t/wide_decoding.hpp>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "game_address_table/game_address_table_impl.hpp"
 
 namespace mapi {
@@ -88,22 +87,20 @@ GameAddress LoadGameAddress(
 
   if (search_range.first == &table[table_count]
       || search_range.first == search_range.second) {
-    std::size_t address_name_wide_length = ::mdc::wide::DecodeAsciiLength(
-        address_name
-    );
+    std::size_t address_name_wide_length = ::std::char_traits<char>::length(address_name);
 
     const wchar_t* address_name_wide_ptr;
 
     if (address_name_wide_length >= kAddressNameWideCapacity) {
       address_name_wide_ptr = L"**Name is longer than character limit**";
     } else {
-      address_name_wide_ptr = ::mdc::wide::DecodeAscii(
-          address_name_wide.data(),
-          address_name
-      );
+      // The array is zeroed past the end of the name.
+      address_name_wide.fill(L'\0');
+      ::std::copy_n(address_name, address_name_wide_length, address_name_wide.begin());
+      address_name_wide_ptr = address_name_wide.data();
     }
 
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"Could not locate address named \"%ls\" for library with value %d.",
         __FILEW__,

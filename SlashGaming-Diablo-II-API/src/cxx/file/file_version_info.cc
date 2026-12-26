@@ -45,8 +45,8 @@
 
 #include "../../../include/cxx/file/file_version_info.hpp"
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 
 namespace mapi {
 
@@ -77,7 +77,7 @@ const wchar_t* FileVersionInfo::QueryFileVersionInfoString(
   );
 
   if (!is_ver_query_value_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"VerQueryValueW",
@@ -105,7 +105,7 @@ const DWORD* FileVersionInfo::QueryFileVersionInfoVar(
   );
 
   if (!is_ver_query_value_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"VerQueryValueW",
@@ -132,7 +132,7 @@ const VS_FIXEDFILEINFO& FileVersionInfo::QueryFixedFileInfo() const {
   );
 
   if (!is_ver_query_value_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"VerQueryValueW",
@@ -153,7 +153,7 @@ const VS_FIXEDFILEINFO& FileVersionInfo::QueryFixedFileInfo() const {
   DWORD file_version_info_size = GetFileVersionInfoSizeW(path, &ignored);
 
   if (file_version_info_size == 0) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"GetFileVersionInfoSizeW",
@@ -184,7 +184,7 @@ const VS_FIXEDFILEINFO& FileVersionInfo::QueryFixedFileInfo() const {
   );
 
   if (!is_get_file_version_info_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"GetFileVersionInfoW",

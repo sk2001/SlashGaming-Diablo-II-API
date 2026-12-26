@@ -50,8 +50,8 @@
 #include <memory>
 #include <string>
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 #include "../../include/cxx/file/file_version_info.hpp"
 #include "backend/d2se/d2se_file_signature.hpp"
 

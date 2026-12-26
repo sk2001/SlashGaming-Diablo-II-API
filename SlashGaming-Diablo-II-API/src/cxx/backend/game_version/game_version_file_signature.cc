@@ -50,8 +50,8 @@
 #include <algorithm>
 #include <utility>
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 #include "../../../../include/cxx/file/file_pe_signature.hpp"
 #include "../../../../include/cxx/game_executable.hpp"
 
@@ -371,7 +371,7 @@ static d2::GameVersion SearchTable(
 
   if (search_range.first == kFilePeSignatureSortedTable.cend()
       || search_range.first == search_range.second) {
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"Could not determine the game version from the file signature.",
         __FILEW__,

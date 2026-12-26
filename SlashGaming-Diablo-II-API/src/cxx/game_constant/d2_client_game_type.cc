@@ -45,8 +45,8 @@
 
 #include "../../../include/cxx/game_constant/d2_client_game_type.hpp"
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../../include/cxx/game_version.hpp"
 
 namespace d2::client_game_type {
@@ -82,7 +82,7 @@ ClientGameType_1_00 ToGameValue_1_00(
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(api_value)
@@ -120,7 +120,7 @@ ClientGameType_1_07 ToGameValue_1_07(ClientGameType api_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(api_value)
@@ -160,7 +160,7 @@ ClientGameType ToApiValue_1_00(ClientGameType_1_00 game_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(game_value)
@@ -198,7 +198,7 @@ ClientGameType ToApiValue_1_07(ClientGameType_1_07 game_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(game_value)

@@ -51,8 +51,8 @@
 #include <utility>
 #include <vector>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../include/cxx/game_address.hpp"
 #include "backend/architecture_opcode.hpp"
 
@@ -144,7 +144,7 @@ void GamePatch::Apply() {
   );
 
   if (!write_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"WriteProcessMemory",
@@ -174,7 +174,7 @@ void GamePatch::Remove() {
   );
 
   if (!write_success) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"WriteProcessMemory",
