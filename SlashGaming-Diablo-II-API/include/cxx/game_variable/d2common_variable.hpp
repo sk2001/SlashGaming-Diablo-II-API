@@ -48,6 +48,5 @@
 
 #include "d2common/d2common_global_belts_txt.hpp"
 #include "d2common/d2common_global_inventory_txt.hpp"
-#include "d2common/d2common_global_inventory_txt_records_count.hpp"
 
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2COMMON_VARIABLE_HPP_

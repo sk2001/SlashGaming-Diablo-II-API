@@ -46,10 +46,6 @@
 #ifndef SGD2MAPI_CXX_GAME_VARIABLE_D2DDRAW_VARIABLE_HPP_
 #define SGD2MAPI_CXX_GAME_VARIABLE_D2DDRAW_VARIABLE_HPP_
 
-#include "d2ddraw/d2ddraw_bit_block_height.hpp"
-#include "d2ddraw/d2ddraw_bit_block_width.hpp"
-#include "d2ddraw/d2ddraw_cel_display_left.hpp"
-#include "d2ddraw/d2ddraw_cel_display_right.hpp"
 #include "d2ddraw/d2ddraw_display_height.hpp"
 #include "d2ddraw/d2ddraw_display_width.hpp"
 

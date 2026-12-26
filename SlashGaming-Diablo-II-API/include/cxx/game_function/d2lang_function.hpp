@@ -47,16 +47,6 @@
 #define SGD2MAPI_CXX_GAME_FUNCTION_D2LANG_FUNCTION_HPP_
 
 #include "d2lang/d2lang_get_string_by_index.hpp"
-#include "d2lang/d2lang_unicode_ascii_to_unicode.hpp"
-#include "d2lang/d2lang_unicode_strcat.hpp"
-#include "d2lang/d2lang_unicode_strcmp.hpp"
-#include "d2lang/d2lang_unicode_strcpy.hpp"
-#include "d2lang/d2lang_unicode_strlen.hpp"
-#include "d2lang/d2lang_unicode_strncat.hpp"
-#include "d2lang/d2lang_unicode_strncmp.hpp"
-#include "d2lang/d2lang_unicode_strncpy.hpp"
-#include "d2lang/d2lang_unicode_tolower.hpp"
-#include "d2lang/d2lang_unicode_toupper.hpp"
 #include "d2lang/d2lang_unicode_unicode_to_utf8.hpp"
 #include "d2lang/d2lang_unicode_utf8_to_unicode.hpp"
 

@@ -46,10 +46,7 @@
 #ifndef SGD2MAPI_CXX_GAME_STRUCT_D2_UNICODE_CHAR_HPP_
 #define SGD2MAPI_CXX_GAME_STRUCT_D2_UNICODE_CHAR_HPP_
 
-#include "d2_unicode_char/d2_unicode_char_api.hpp"
 #include "d2_unicode_char/d2_unicode_char_struct.hpp"
-#include "d2_unicode_char/d2_unicode_char_view.hpp"
-#include "d2_unicode_char/d2_unicode_char_wrapper.hpp"
 #include "d2_unicode_char/d2_unicode_string_api.hpp"
 #include "d2_unicode_char/d2_unicode_string_view_api.hpp"
 
