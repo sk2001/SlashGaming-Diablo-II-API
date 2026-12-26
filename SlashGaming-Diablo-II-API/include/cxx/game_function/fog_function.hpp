@@ -46,7 +46,5 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_FOG_FUNCTION_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_FOG_FUNCTION_HPP_
 
-#include "fog/fog_alloc_client_memory.hpp"
-#include "fog/fog_free_client_memory.hpp"
 
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_FOG_FUNCTION_HPP_

@@ -46,7 +46,5 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_STORM_FUNCTION_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_STORM_FUNCTION_HPP_
 
-#include "storm/storm_s_file_close_archive.hpp"
-#include "storm/storm_s_file_open_archive.hpp"
 
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_STORM_FUNCTION_HPP_
