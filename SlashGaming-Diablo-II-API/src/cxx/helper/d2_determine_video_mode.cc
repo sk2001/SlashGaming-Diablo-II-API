@@ -52,8 +52,8 @@
 #include <string_view>
 #include <utility>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../../include/cxx/game_executable.hpp"
 #include "../backend/d2se/d2se_ini.hpp"
 

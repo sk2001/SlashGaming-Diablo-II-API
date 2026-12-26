@@ -48,8 +48,8 @@
 #include <windows.h>
 #include <stdexcept>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../../../include/cxx/game_function/d2lang_function.hpp"
 #include "../../../../include/cxx/game_function/d2win_function.hpp"
 #include "../../../../include/cxx/game_version.hpp"
@@ -266,7 +266,7 @@ void UnicodeStringView_Api::Draw(
     }
 
     default: {
-      ::mdc::error::ExitOnGeneralError(
+      ::Mapi_ExitOnGeneralError(
           L"Error",
           L"Invalid value for DrawPositionXBehavior: %d.",
           __FILEW__,

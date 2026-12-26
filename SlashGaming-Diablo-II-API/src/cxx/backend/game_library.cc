@@ -48,8 +48,8 @@
 #include <windows.h>
 #include <cassert>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 
 namespace mapi {
 
@@ -73,7 +73,7 @@ GameLibrary::~GameLibrary() {
     BOOL is_free_library_success = FreeLibrary(module_handle);
 
     if (!is_free_library_success) {
-      ::mdc::error::ExitOnWindowsFunctionError(
+      ::Mapi_ExitOnWindowsFunctionError(
           __FILEW__,
           __LINE__,
           L"FreeLibrary",
@@ -120,7 +120,7 @@ std::intptr_t GameLibrary::LoadGameLibraryBaseAddress(const wchar_t* path) {
   HMODULE base_address = LoadLibraryW(path);
 
   if (base_address == nullptr) {
-    ::mdc::error::ExitOnWindowsFunctionError(
+    ::Mapi_ExitOnWindowsFunctionError(
         __FILEW__,
         __LINE__,
         L"LoadLibraryW",

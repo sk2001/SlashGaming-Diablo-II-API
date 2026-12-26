@@ -49,8 +49,8 @@
 
 #include "../../../include/cxx/game_constant/d2_screen_open_mode.hpp"
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 
 namespace d2::screen_open_mode {
 
@@ -77,7 +77,7 @@ ScreenOpenMode_1_07 ToGameValue_1_07(ScreenOpenMode api_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(api_value)
@@ -111,7 +111,7 @@ ScreenOpenMode ToApiValue_1_07(ScreenOpenMode_1_07 game_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(game_value)

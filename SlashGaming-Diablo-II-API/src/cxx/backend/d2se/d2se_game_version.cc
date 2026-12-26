@@ -50,8 +50,8 @@
 #include <array>
 #include <utility>
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 
 namespace d2::d2se::intern::game_version {
 namespace {
@@ -135,7 +135,7 @@ static void ExitOnUnknownD2seVersionString(
     const wchar_t* file_path,
     int line
 ) {
-  ::mdc::error::ExitOnGeneralError(
+  ::Mapi_ExitOnGeneralError(
       L"Error",
       L"Unknown D2SE.ini Diablo II version string %.*ls.",
       file_path,

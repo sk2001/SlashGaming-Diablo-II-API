@@ -48,8 +48,8 @@
 #include <cstddef>
 #include <array>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../include/cxx/file/file_version_info.hpp"
 #include "../../include/cxx/game_executable.hpp"
 #include "../../include/cxx/game_version.hpp"
@@ -181,7 +181,7 @@ const wchar_t* GetPathWithoutRedirect(
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(library)

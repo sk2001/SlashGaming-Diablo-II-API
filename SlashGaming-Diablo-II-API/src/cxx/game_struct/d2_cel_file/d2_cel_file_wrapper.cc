@@ -48,8 +48,8 @@
 #include <windows.h>
 #include <vector>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../../../../include/cxx/game_function/d2gfx/d2gfx_draw_cel_context.hpp"
 #include "../../../../include/cxx/game_struct/d2_cel/d2_cel_view.hpp"
 #include "../../../../include/cxx/game_struct/d2_cel_context/d2_cel_context_api.hpp"
@@ -167,7 +167,7 @@ bool CelFile_Wrapper::DrawAllFrames(
     }
 
     default: {
-      ::mdc::error::ExitOnGeneralError(
+      ::Mapi_ExitOnGeneralError(
           L"Error",
           L"Invalid value for DrawPositionXBehavior: %d.",
           __FILEW__,
@@ -196,7 +196,7 @@ bool CelFile_Wrapper::DrawAllFrames(
     }
 
     default: {
-      ::mdc::error::ExitOnGeneralError(
+      ::Mapi_ExitOnGeneralError(
           L"Error",
           L"Invalid value for DrawPositionYBehavior: %d.",
           __FILEW__,

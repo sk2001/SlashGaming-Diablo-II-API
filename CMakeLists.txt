@@ -52,9 +52,6 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# External dependencies
-add_subdirectory(external)
-
 # Enable NASM
 set(CMAKE_ASM_NASM_OBJECT_FORMAT win32)
 enable_language(ASM_NASM)
@@ -252,8 +249,7 @@ target_precompile_headers(lib${PROJECT_NAME} PRIVATE ${PCH_FILES})
 
 target_include_directories(lib${PROJECT_NAME} PUBLIC "${PROJECT_DIR}/include")
 
-target_link_libraries(lib${PROJECT_NAME} PUBLIC libMDCc libMDCcpp98 shlwapi version)
-add_dependencies(lib${PROJECT_NAME} libMDCc libMDCcpp98)
+target_link_libraries(lib${PROJECT_NAME} PUBLIC shlwapi version)
 
 # Output DLL
 add_library(${PROJECT_NAME} SHARED ${SOURCE_FILES})
@@ -264,8 +260,7 @@ target_compile_definitions(${PROJECT_NAME} INTERFACE SGD2MAPI_DLLIMPORT)
 
 target_include_directories(${PROJECT_NAME} PUBLIC "${PROJECT_DIR}/include")
 
-target_link_libraries(${PROJECT_NAME} PUBLIC libMDCc libMDCcpp98 shlwapi version)
-add_dependencies(${PROJECT_NAME} libMDCc libMDCcpp98)
+target_link_libraries(${PROJECT_NAME} PUBLIC shlwapi version)
 
 # MSVC options
 if (MSVC)

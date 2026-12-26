@@ -49,8 +49,8 @@
 
 #include "../../../include/cxx/game_constant/d2_text_color.hpp"
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 
 namespace d2::text_color {
 
@@ -137,7 +137,7 @@ TextColor_1_00 ToGameValue_1_00(TextColor api_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(api_value)
@@ -231,7 +231,7 @@ TextColor ToApiValue_1_00(TextColor_1_00 game_value) {
     }
 
     default: {
-      ::mdc::error::ExitOnConstantMappingError(
+      ::Mapi_ExitOnConstantMappingError(
           __FILEW__,
           __LINE__,
           static_cast<int>(game_value)

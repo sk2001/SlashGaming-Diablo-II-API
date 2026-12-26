@@ -47,8 +47,8 @@
 
 #include <windows.h>
 
-#include <mdc/wchar_t/filew.h>
-#include <mdc/error/exit_on_error.hpp>
+#include <wchar.h>
+#include <sgd2mapi_error.h>
 #include "../../../../include/cxx/game_executable.hpp"
 #include "../file/fixed_file_version.hpp"
 
@@ -169,7 +169,7 @@ static GameVersion SearchTable(
     }
 
     default: {
-      ::mdc::error::ExitOnGeneralError(
+      ::Mapi_ExitOnGeneralError(
           L"Error",
           L"Could not map the file version %u.%u.%u.%u to a known "
               L"game version.",

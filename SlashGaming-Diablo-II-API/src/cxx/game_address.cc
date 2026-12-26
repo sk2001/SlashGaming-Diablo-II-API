@@ -48,11 +48,12 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <algorithm>
 #include <array>
+#include <string>
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
-#include <mdc/wchar_t/wide_decoding.hpp>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "backend/game_library.hpp"
 
 namespace mapi {
@@ -82,22 +83,20 @@ GameAddress GameAddress::FromExportedName(
   );
 
   if (raw_address == nullptr) {
-    std::size_t exported_name_wide_length = ::mdc::wide::DecodeAsciiLength(
-        exported_name
-    );
+    std::size_t exported_name_wide_length = ::std::char_traits<char>::length(exported_name);
 
     const wchar_t* exported_name_wide_ptr;
 
     if (exported_name_wide_length >= kExportedNameWideCapacity) {
       exported_name_wide_ptr = L"**Name is longer than character limit**";
     } else {
-      exported_name_wide_ptr = ::mdc::wide::DecodeAscii(
-          exported_name_wide.data(),
-          exported_name
-      );
+      // The array is zeroed past the end of the name.
+      exported_name_wide.fill(L'\0');
+      ::std::copy_n(exported_name, exported_name_wide_length, exported_name_wide.begin());
+      exported_name_wide_ptr = exported_name_wide.data();
     }
 
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"%ls failed with error code 0x%X. Could not locate exported "
             L"name %ls from the path %ls.",
@@ -154,7 +153,7 @@ GameAddress GameAddress::FromOrdinal(
   );
 
   if (func_address == nullptr) {
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"%ls failed with error code 0x%X. Could not locate "
             L"exported ordinal %hd from the path %ls.",

@@ -45,8 +45,8 @@
 
 #include "../../../include/cxx/game_patch.hpp"
 
-#include <mdc/error/exit_on_error.hpp>
-#include <mdc/wchar_t/filew.h>
+#include <sgd2mapi_error.h>
+#include <wchar.h>
 #include "../backend/architecture_opcode.hpp"
 
 namespace mapi {
@@ -80,7 +80,7 @@ GamePatch GamePatch::MakeGameBranchPatch(
   // Check that the patch size is large enough to allow the insertion of the
   // branch call.
   if (patch_size < kBranchPatchMinSize) {
-    ::mdc::error::ExitOnGeneralError(
+    ::Mapi_ExitOnGeneralError(
         L"Error",
         L"The specified branch patch at 0x%X requires a minimum size "
             L"of %u bytes. The size specified is %u bytes.",
