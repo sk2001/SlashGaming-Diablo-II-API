@@ -12,6 +12,9 @@ The library is 32-bit only and has no dependencies. It builds with Visual Studio
 ```
 cmake -S . -B build -A Win32
 cmake --build build --config Release
+ctest --test-dir build --build-config Release --output-on-failure
 ```
+
+The tests cover the parts that do not need a running game. They are built only when this library is the top-level project.
 
 See [LICENSE.md](LICENSE.md) for the license.

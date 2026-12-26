@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_inventory_record/d2_inventory_record_view.hpp"
+#include "cxx/game_struct/d2_inventory_record/d2_inventory_record_view.hpp"
 
 namespace d2 {
 

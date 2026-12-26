@@ -47,9 +47,9 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_variable/d2direct3d/d2direct3d_display_width.hpp"
+#include "cxx/game_variable/d2direct3d/d2direct3d_display_width.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "../../backend/game_address_table.hpp"
 
 namespace d2::d2direct3d {

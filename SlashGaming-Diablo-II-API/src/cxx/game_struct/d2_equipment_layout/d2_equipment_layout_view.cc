@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_equipment_layout/d2_equipment_layout_view.hpp"
+#include "cxx/game_struct/d2_equipment_layout/d2_equipment_layout_view.hpp"
 
 namespace d2 {
 

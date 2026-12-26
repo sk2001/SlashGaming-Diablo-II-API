@@ -46,9 +46,9 @@
 #ifndef SGD2MAPI_CXX_GAME_VARIABLE_D2COMMON_D2COMMON_GLOBAL_INVENTORY_TXT_HPP_
 #define SGD2MAPI_CXX_GAME_VARIABLE_D2COMMON_D2COMMON_GLOBAL_INVENTORY_TXT_HPP_
 
-#include "../../game_struct/d2_inventory_record/d2_inventory_record_struct.hpp"
+#include "cxx/game_struct/d2_inventory_record/d2_inventory_record_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2common {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetGlobalInventoryTxt_1_00(InventoryRecord_1_00* inventory_record
 
 } // namespace d2::d2common
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2COMMON_D2COMMON_GLOBAL_INVENTORY_TXT_HPP_

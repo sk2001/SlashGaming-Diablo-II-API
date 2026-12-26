@@ -46,8 +46,8 @@
 #ifndef SGD2MAPI_CXX_BACKEND_GAME_ADDRESS_TABLE_HPP_
 #define SGD2MAPI_CXX_BACKEND_GAME_ADDRESS_TABLE_HPP_
 
-#include "../../../include/cxx/default_game_library.hpp"
-#include "../../../include/cxx/game_address.hpp"
+#include "cxx/default_game_library.hpp"
+#include "cxx/game_address.hpp"
 
 namespace mapi {
 

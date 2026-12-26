@@ -52,8 +52,8 @@
 
 #include <wchar.h>
 #include <sgd2mapi_error.h>
-#include "../../../../include/cxx/file/file_pe_signature.hpp"
-#include "../../../../include/cxx/game_executable.hpp"
+#include "cxx/file/file_pe_signature.hpp"
+#include "cxx/game_executable.hpp"
 
 namespace d2::intern::file_signature {
 namespace {

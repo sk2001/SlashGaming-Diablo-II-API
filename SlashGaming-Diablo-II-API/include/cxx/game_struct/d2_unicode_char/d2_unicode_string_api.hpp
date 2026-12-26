@@ -51,11 +51,11 @@
 #include <string_view>
 #include <variant>
 
-#include "../../helper/d2_draw_options.hpp"
+#include "cxx/helper/d2_draw_options.hpp"
 #include "d2_unicode_char_struct.hpp"
 #include "d2_unicode_string_view_api.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -326,5 +326,5 @@ DLLEXPORT std::strong_ordering operator<=>(
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_UNICODE_CHAR_D2_UNICODE_STRING_API_HPP_

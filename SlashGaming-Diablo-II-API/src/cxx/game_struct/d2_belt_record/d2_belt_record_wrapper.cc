@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_belt_record/d2_belt_record_wrapper.hpp"
+#include "cxx/game_struct/d2_belt_record/d2_belt_record_wrapper.hpp"
 
 namespace d2 {
 

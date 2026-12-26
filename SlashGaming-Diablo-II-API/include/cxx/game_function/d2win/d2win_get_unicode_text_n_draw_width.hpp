@@ -48,9 +48,9 @@
 
 #include <cstdint>
 
-#include "../../game_struct/d2_unicode_char/d2_unicode_char_struct.hpp"
+#include "cxx/game_struct/d2_unicode_char/d2_unicode_char_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -66,5 +66,5 @@ DLLEXPORT std::int32_t GetUnicodeTextNDrawWidth_1_00(
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_GET_UNICODE_TEXT_N_DRAW_WIDTH_HPP_

@@ -43,14 +43,14 @@
  *  work.
  */
 
-#include "../../include/cxx/game_version.hpp"
+#include "cxx/game_version.hpp"
 
 #include <windows.h>
 #include <cstdint>
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../include/cxx/game_executable.hpp"
+#include "cxx/game_executable.hpp"
 #include "backend/d2se/d2se_ini.hpp"
 #include "backend/game_version/game_version_file_version.hpp"
 #include "backend/game_version/game_version_file_signature.hpp"

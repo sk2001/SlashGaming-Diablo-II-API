@@ -46,9 +46,9 @@
 #ifndef SGD2MAPI_CXX_GAME_VARIABLE_D2CLIENT_D2CLIENT_GAME_TYPE_HPP_
 #define SGD2MAPI_CXX_GAME_VARIABLE_D2CLIENT_D2CLIENT_GAME_TYPE_HPP_
 
-#include "../../game_constant/d2_client_game_type.hpp"
+#include "cxx/game_constant/d2_client_game_type.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2client {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetGameType_1_07(ClientGameType_1_07 game_type);
 
 } // namespace d2::d2client
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2CLIENT_D2CLIENT_GAME_TYPE_HPP_

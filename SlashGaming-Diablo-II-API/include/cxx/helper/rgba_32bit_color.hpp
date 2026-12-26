@@ -48,7 +48,7 @@
 
 #include <cstdint>
 
-#include "../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace mapi {
 
@@ -87,5 +87,5 @@ class DLLEXPORT Rgba32BitColor {
 
 } // namespace mapi
 
-#include "../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_HELPER_RGBA_32BIT_COLOR_HPP_

@@ -46,8 +46,8 @@
 #ifndef SGMAPI_CXX_BACKEND_GAME_ADDRESS_TABLE_GAME_ADDRESS_LOCATOR_GAME_EXPORTED_NAME_LOCATOR_HPP_
 #define SGMAPI_CXX_BACKEND_GAME_ADDRESS_TABLE_GAME_ADDRESS_LOCATOR_GAME_EXPORTED_NAME_LOCATOR_HPP_
 
-#include "../../../../../include/cxx/game_address.hpp"
-#include "../../../../../include/cxx/default_game_library.hpp"
+#include "cxx/game_address.hpp"
+#include "cxx/default_game_library.hpp"
 
 namespace mapi {
 

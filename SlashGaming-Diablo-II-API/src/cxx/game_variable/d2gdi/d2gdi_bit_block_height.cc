@@ -47,9 +47,9 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_variable/d2gdi/d2gdi_bit_block_height.hpp"
+#include "cxx/game_variable/d2gdi/d2gdi_bit_block_height.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "../../backend/game_address_table.hpp"
 
 namespace d2::d2gdi {

@@ -47,9 +47,9 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_function/d2win/d2win_unload_cel_file.hpp"
+#include "cxx/game_function/d2win/d2win_unload_cel_file.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "../../../asm_x86_macro.h"
 #include "../../backend/game_address_table.hpp"
 #include "../../backend/game_function/fastcall_function.hpp"

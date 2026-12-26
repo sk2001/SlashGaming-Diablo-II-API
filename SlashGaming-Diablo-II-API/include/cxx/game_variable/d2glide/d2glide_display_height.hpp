@@ -48,7 +48,7 @@
 
 #include <cstdint>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2glide {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetDisplayHeight_1_00(std::int32_t height);
 
 } // namespace d2::d2glide
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2GLIDE_D2GLIDE_DISPLAY_HEIGHT_HPP_

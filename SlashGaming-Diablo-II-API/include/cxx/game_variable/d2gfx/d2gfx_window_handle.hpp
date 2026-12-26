@@ -48,7 +48,7 @@
 
 #include <windows.h>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2gfx {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetWindowHandle_1_00(HWND window_handle);
 
 } // namespace d2::d2gfx
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2GFX_D2GFX_WINDOW_HANDLE_HPP_

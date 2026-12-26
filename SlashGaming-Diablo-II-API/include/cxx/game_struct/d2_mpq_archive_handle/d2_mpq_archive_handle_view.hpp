@@ -49,10 +49,10 @@
 #include <cstddef>
 #include <variant>
 
-#include "../d2_mpq_archive/d2_mpq_archive_view.hpp"
+#include "cxx/game_struct/d2_mpq_archive/d2_mpq_archive_view.hpp"
 #include "d2_mpq_archive_handle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -146,5 +146,5 @@ class DLLEXPORT MpqArchiveHandle_View {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_MPQ_ARCHIVE_HANDLE_D2_MPQ_ARCHIVE_HANDLE_VIEW_HPP_

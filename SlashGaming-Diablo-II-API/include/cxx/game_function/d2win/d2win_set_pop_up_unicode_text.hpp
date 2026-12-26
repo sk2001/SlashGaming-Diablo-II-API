@@ -48,11 +48,11 @@
 
 #include <cstdint>
 
-#include "../../game_bool.hpp"
-#include "../../game_constant/d2_text_color.hpp"
-#include "../../game_struct/d2_unicode_char/d2_unicode_char_struct.hpp"
+#include "cxx/game_bool.hpp"
+#include "cxx/game_constant/d2_text_color.hpp"
+#include "cxx/game_struct/d2_unicode_char/d2_unicode_char_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -74,5 +74,5 @@ DLLEXPORT void SetPopUpUnicodeText_1_00(
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_SET_POP_UP_UNICODE_TEXT_HPP_

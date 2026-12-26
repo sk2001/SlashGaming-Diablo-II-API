@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../include/cxx/file/file_version_info.hpp"
+#include "cxx/file/file_version_info.hpp"
 
 #include <wchar.h>
 #include <sgd2mapi_error.h>

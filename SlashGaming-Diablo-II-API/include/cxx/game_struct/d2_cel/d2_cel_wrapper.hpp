@@ -52,7 +52,7 @@
 #include "d2_cel_struct.hpp"
 #include "d2_cel_view.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -197,5 +197,5 @@ class DLLEXPORT Cel_Wrapper {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_CEL_D2_CEL_WRAPPER_HPP_

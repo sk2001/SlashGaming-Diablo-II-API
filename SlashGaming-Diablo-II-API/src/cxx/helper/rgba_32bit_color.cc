@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../include/cxx/helper/rgba_32bit_color.hpp"
+#include "cxx/helper/rgba_32bit_color.hpp"
 
 namespace mapi {
 

@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../include/cxx/game_patch.hpp"
+#include "cxx/game_patch.hpp"
 
 #include <windows.h>
 #include <cstddef>
@@ -53,7 +53,7 @@
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../include/cxx/game_address.hpp"
+#include "cxx/game_address.hpp"
 #include "backend/architecture_opcode.hpp"
 
 namespace mapi {
@@ -154,6 +154,12 @@ void GamePatch::Apply() {
     return;
   }
 
+  FlushInstructionCache(
+      GetCurrentProcess(),
+      (void*) raw_address,
+      this->patch_buffer().size()
+  );
+
   this->is_patch_applied_ = true;
 }
 
@@ -183,6 +189,12 @@ void GamePatch::Remove() {
 
     return;
   }
+
+  FlushInstructionCache(
+      GetCurrentProcess(),
+      (void*) raw_address,
+      this->unpatched_buffer().size()
+  );
 
   this->is_patch_applied_ = false;
 }

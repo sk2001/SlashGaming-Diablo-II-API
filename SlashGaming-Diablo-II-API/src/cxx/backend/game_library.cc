@@ -66,24 +66,9 @@ GameLibrary::GameLibrary(GameLibrary&& rhs) noexcept
   rhs.base_address_ = reinterpret_cast<std::intptr_t>(nullptr);
 };
 
-GameLibrary::~GameLibrary() {
-  HMODULE module_handle = reinterpret_cast<HMODULE>(this->base_address());
-
-  if (module_handle != nullptr) {
-    BOOL is_free_library_success = FreeLibrary(module_handle);
-
-    if (!is_free_library_success) {
-      ::Mapi_ExitOnWindowsFunctionError(
-          __FILEW__,
-          __LINE__,
-          L"FreeLibrary",
-          GetLastError()
-      );
-    }
-  }
-
-  this->base_address_ = reinterpret_cast<std::intptr_t>(nullptr);
-}
+// The libraries stay loaded: the instances are static, so they are destroyed
+// while this module is unloading, when calling FreeLibrary is not safe.
+GameLibrary::~GameLibrary() = default;
 
 GameLibrary& GameLibrary::operator=(GameLibrary&& rhs) noexcept {
   if (this == &rhs) {

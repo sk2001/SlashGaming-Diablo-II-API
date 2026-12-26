@@ -43,12 +43,12 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_unicode_char/d2_unicode_string_api.hpp"
+#include "cxx/game_struct/d2_unicode_char/d2_unicode_string_api.hpp"
 
 #include <string>
 
-#include "../../../../include/cxx/game_function/d2lang_function.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_function/d2lang_function.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2 {
 namespace {

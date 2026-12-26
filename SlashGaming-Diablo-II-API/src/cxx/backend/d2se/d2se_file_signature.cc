@@ -49,7 +49,7 @@
 #include <algorithm>
 #include <array>
 
-#include "../../../../include/cxx/file/file_pe_signature.hpp"
+#include "cxx/file/file_pe_signature.hpp"
 
 namespace d2::d2se::intern::file_signature {
 namespace {

@@ -47,10 +47,10 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_function/d2win/d2win_get_unicode_text_n_draw_width.hpp"
+#include "cxx/game_function/d2win/d2win_get_unicode_text_n_draw_width.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/default_game_library.hpp"
+#include "cxx/game_version.hpp"
 #include "../../../asm_x86_macro.h"
 #include "../../backend/game_address_table.hpp"
 #include "../../backend/game_function/fastcall_function.hpp"

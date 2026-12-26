@@ -46,9 +46,9 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_SET_UNICODE_TEXT_FONT_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_SET_UNICODE_TEXT_FONT_HPP_
 
-#include "../../game_constant/d2_text_font.hpp"
+#include "cxx/game_constant/d2_text_font.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -58,5 +58,5 @@ DLLEXPORT TextFont_1_00 SetUnicodeTextFont_1_00(TextFont_1_00 text_font);
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_SET_UNICODE_TEXT_FONT_HPP_

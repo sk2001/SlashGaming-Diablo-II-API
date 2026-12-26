@@ -49,14 +49,14 @@
 #include <cstddef>
 #include <type_traits>
 
-#include "../../helper/d2_draw_options.hpp"
-#include "../d2_cel/d2_cel_struct.hpp"
-#include "../d2_cel_file/d2_cel_file_view.hpp"
-#include "../d2_cel_file/d2_cel_file_wrapper.hpp"
+#include "cxx/helper/d2_draw_options.hpp"
+#include "cxx/game_struct/d2_cel/d2_cel_struct.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_view.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_wrapper.hpp"
 #include "d2_cel_context_struct.hpp"
 #include "d2_cel_context_view.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -239,5 +239,5 @@ class DLLEXPORT CelContext_Wrapper {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_CEL_CONTEXT_D2_CEL_CONTEXT_WRAPPER_HPP_

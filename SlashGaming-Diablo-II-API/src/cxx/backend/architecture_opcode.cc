@@ -47,7 +47,7 @@
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../../include/cxx/game_branch_type.hpp"
+#include "cxx/game_branch_type.hpp"
 
 namespace mapi {
 

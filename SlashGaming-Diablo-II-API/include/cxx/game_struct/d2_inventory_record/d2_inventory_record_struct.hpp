@@ -50,11 +50,11 @@
 #include <type_traits>
 #include <variant>
 
-#include "../d2_equipment_layout/d2_equipment_layout_struct.hpp"
-#include "../d2_grid_layout/d2_grid_layout_struct.hpp"
-#include "../d2_positional_rectangle/d2_positional_rectangle_struct.hpp"
+#include "cxx/game_struct/d2_equipment_layout/d2_equipment_layout_struct.hpp"
+#include "cxx/game_struct/d2_grid_layout/d2_grid_layout_struct.hpp"
+#include "cxx/game_struct/d2_positional_rectangle/d2_positional_rectangle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -87,5 +87,5 @@ static_assert(offsetof(InventoryRecord_1_00, equipment_slots) == 0x28);
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_INVENTORY_RECORD_D2_INVENTORY_RECORD_STRUCT_HPP_

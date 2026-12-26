@@ -50,5 +50,5 @@
 #include "d2_unicode_char/d2_unicode_string_api.hpp"
 #include "d2_unicode_char/d2_unicode_string_view_api.hpp"
 
-#include "../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_UNICODE_CHAR_HPP_

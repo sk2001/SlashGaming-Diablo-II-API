@@ -48,8 +48,8 @@
 
 #include <cstdint>
 
-#include "../../../../../include/cxx/game_address.hpp"
-#include "../../../../../include/cxx/default_game_library.hpp"
+#include "cxx/game_address.hpp"
+#include "cxx/default_game_library.hpp"
 
 namespace mapi {
 

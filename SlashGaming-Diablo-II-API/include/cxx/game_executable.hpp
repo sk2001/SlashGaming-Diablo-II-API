@@ -50,7 +50,7 @@
 
 #include <cstddef>
 
-#include "../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace mapi::game_executable {
 
@@ -77,5 +77,5 @@ DLLEXPORT const VS_FIXEDFILEINFO& QueryFixedFileInfo();
 
 } // namespace mapi::game_executable
 
-#include "../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_EXECUTABLE_HPP_

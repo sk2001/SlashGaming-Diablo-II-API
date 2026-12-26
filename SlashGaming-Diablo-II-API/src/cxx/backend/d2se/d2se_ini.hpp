@@ -46,8 +46,8 @@
 #ifndef SGD2MAPI_CXX_BACKEND_D2SE_D2SE_INI_HPP_
 #define SGD2MAPI_CXX_BACKEND_D2SE_D2SE_INI_HPP_
 
-#include "../../../../include/cxx/game_constant/d2_video_mode.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_constant/d2_video_mode.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2::d2se::intern::d2se_ini {
 

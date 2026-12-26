@@ -47,10 +47,10 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_function/d2common/d2common_get_global_belt_slot_position.hpp"
+#include "cxx/game_function/d2common/d2common_get_global_belt_slot_position.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/default_game_library.hpp"
+#include "cxx/game_version.hpp"
 #include "../../../asm_x86_macro.h"
 #include "../../backend/game_address_table.hpp"
 #include "../../backend/game_function/stdcall_function.hpp"

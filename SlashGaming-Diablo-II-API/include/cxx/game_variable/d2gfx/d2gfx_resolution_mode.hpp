@@ -48,7 +48,7 @@
 
 #include <cstdint>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2gfx {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetResolutionMode_1_00(std::uint32_t resolution_mode);
 
 } // namespace d2::d2gfx
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2GFX_D2GFX_RESOLUTION_MODE_HPP_

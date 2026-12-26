@@ -43,11 +43,11 @@
  *  work.
  */
 
-#include "../../../include/cxx/game_constant/d2_client_game_type.hpp"
+#include "cxx/game_constant/d2_client_game_type.hpp"
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../../include/cxx/game_version.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2::client_game_type {
 

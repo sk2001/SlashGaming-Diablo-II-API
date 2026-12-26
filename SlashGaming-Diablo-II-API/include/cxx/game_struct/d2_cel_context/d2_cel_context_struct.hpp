@@ -51,10 +51,10 @@
 #include <type_traits>
 #include <variant>
 
-#include "../../game_undefined.hpp"
-#include "../d2_cel_file/d2_cel_file_struct.hpp"
+#include "cxx/game_undefined.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -112,5 +112,5 @@ static_assert(offsetof(CelContext_1_13C, direction_index) == 0x40);
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_CEL_CONTEXT_D2_CEL_CONTEXT_STRUCT_HPP_

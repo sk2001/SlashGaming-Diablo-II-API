@@ -49,7 +49,7 @@
 
 #include <wchar.h>
 #include <sgd2mapi_error.h>
-#include "../../../../include/cxx/game_executable.hpp"
+#include "cxx/game_executable.hpp"
 #include "../file/fixed_file_version.hpp"
 
 namespace d2::intern::file_version {

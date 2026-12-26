@@ -43,16 +43,16 @@
  *  work.
  */
 
-#include "../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 
 #include <cstddef>
 #include <array>
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../include/cxx/file/file_version_info.hpp"
-#include "../../include/cxx/game_executable.hpp"
-#include "../../include/cxx/game_version.hpp"
+#include "cxx/file/file_version_info.hpp"
+#include "cxx/game_executable.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2 {
 namespace default_library {

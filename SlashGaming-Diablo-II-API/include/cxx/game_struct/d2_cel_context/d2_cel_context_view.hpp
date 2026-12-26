@@ -49,10 +49,10 @@
 #include <cstddef>
 #include <variant>
 
-#include "../d2_cel_file/d2_cel_file_view.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_view.hpp"
 #include "d2_cel_context_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -149,5 +149,5 @@ class DLLEXPORT CelContext_View {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_CEL_CONTEXT_D2_CEL_CONTEXT_VIEW_HPP_

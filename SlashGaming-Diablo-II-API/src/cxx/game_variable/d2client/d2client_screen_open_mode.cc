@@ -47,11 +47,11 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_variable/d2client/d2client_screen_open_mode.hpp"
+#include "cxx/game_variable/d2client/d2client_screen_open_mode.hpp"
 
 #include <cstdint>
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "../../backend/game_address_table.hpp"
 
 namespace d2::d2client {
