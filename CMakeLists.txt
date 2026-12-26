@@ -151,3 +151,9 @@ if (MSVC)
 endif (MSVC)
 
 source_group(TREE ${CMAKE_CURRENT_SOURCE_DIR} FILES ${SOURCE_FILES})
+
+# The tests are built when the library is not a dependency of another project.
+if (PROJECT_IS_TOP_LEVEL)
+    enable_testing()
+    add_subdirectory(tests)
+endif (PROJECT_IS_TOP_LEVEL)

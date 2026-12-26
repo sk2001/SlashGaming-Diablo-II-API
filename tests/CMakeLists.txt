@@ -1,0 +1,3 @@
+add_executable(sgd2mapi_tests sgd2mapi_tests.cc)
+target_link_libraries(sgd2mapi_tests PRIVATE libSGD2MAPI)
+add_test(NAME sgd2mapi_tests COMMAND sgd2mapi_tests)
