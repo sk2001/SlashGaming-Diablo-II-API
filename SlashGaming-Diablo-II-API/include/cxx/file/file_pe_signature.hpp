@@ -54,7 +54,7 @@
 #include <fstream>
 #include <utility>
 
-#include "../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace mapi {
 
@@ -111,5 +111,5 @@ class FilePeSignature {
 
 } // namespace
 
-#include "../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGMAPI_CXX_FILE_FILE_PE_SIGNATURE_HPP_

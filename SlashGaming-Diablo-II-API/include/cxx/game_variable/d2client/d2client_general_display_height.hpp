@@ -48,7 +48,7 @@
 
 #include <cstdint>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2client {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetGeneralDisplayHeight_1_00(std::int32_t general_display_height)
 
 } // namespace d2::d2client
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2CLIENT_D2CLIENT_GENERAL_DISPLAY_HEIGHT_HPP_

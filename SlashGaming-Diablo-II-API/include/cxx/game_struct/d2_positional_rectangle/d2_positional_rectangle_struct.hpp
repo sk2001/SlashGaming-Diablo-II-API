@@ -51,7 +51,7 @@
 #include <type_traits>
 #include <variant>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -86,5 +86,5 @@ static_assert(offsetof(PositionalRectangle_1_00, bottom) == 0x0C);
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_POSITIONAL_RECTANGLE_D2_POSITIONAL_RECTANGLE_STRUCT_HPP_

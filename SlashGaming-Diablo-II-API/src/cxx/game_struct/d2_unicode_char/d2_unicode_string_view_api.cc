@@ -43,16 +43,16 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_unicode_char/d2_unicode_string_view_api.hpp"
+#include "cxx/game_struct/d2_unicode_char/d2_unicode_string_view_api.hpp"
 
 #include <windows.h>
 #include <stdexcept>
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../../../include/cxx/game_function/d2lang_function.hpp"
-#include "../../../../include/cxx/game_function/d2win_function.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_function/d2lang_function.hpp"
+#include "cxx/game_function/d2win_function.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2 {
 namespace {

@@ -43,10 +43,10 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_cel_file/d2_cel_file_api.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_api.hpp"
 
-#include "../../../../include/cxx/game_function/d2win/d2win_load_cel_file.hpp"
-#include "../../../../include/cxx/game_function/d2win/d2win_unload_cel_file.hpp"
+#include "cxx/game_function/d2win/d2win_load_cel_file.hpp"
+#include "cxx/game_function/d2win/d2win_unload_cel_file.hpp"
 
 namespace d2 {
 

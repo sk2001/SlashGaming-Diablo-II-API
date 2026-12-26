@@ -48,9 +48,9 @@
 
 #include <cstdint>
 
-#include "../../d2api_version.h"
+#include "d2api_version.h"
 
-#include "../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -143,5 +143,5 @@ using enum ClientGameType_1_07;
 
 } // namespace d2
 
-#include "../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_CONSTANT_D2_CLIENT_GAME_TYPE_HPP_

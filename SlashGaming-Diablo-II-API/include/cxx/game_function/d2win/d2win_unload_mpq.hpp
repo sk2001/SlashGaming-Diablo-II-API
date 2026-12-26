@@ -46,9 +46,9 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_UNLOAD_MPQ_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_UNLOAD_MPQ_HPP_
 
-#include "../../game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_struct.hpp"
+#include "cxx/game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -58,5 +58,5 @@ DLLEXPORT void UnloadMpq_1_00(MpqArchiveHandle_1_00* mpq_archive_handle);
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_UNLOAD_MPQ_HPP_

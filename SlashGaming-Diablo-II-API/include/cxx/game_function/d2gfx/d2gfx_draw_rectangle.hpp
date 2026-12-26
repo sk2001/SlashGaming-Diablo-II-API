@@ -48,9 +48,9 @@
 
 #include <cstdint>
 
-#include "../../game_constant/d2_draw_effect.hpp"
+#include "cxx/game_constant/d2_draw_effect.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2gfx {
 
@@ -74,5 +74,5 @@ DLLEXPORT void DrawRectangle_1_00(
 
 } // namespace d2::d2gfx
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2GFX_D2GFX_DRAW_RECTANGLE_HPP_

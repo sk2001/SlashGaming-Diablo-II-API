@@ -48,7 +48,7 @@
 
 #include <tuple>
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "game_address_locator/game_address_locator.hpp"
 #include "game_address_locator/game_exported_name_locator.hpp"
 #include "game_address_locator/game_ordinal_locator.hpp"

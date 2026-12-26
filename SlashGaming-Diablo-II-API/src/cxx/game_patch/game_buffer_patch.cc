@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../include/cxx/game_patch.hpp"
+#include "cxx/game_patch.hpp"
 
 namespace mapi {
 

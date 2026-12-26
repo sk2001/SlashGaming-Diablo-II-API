@@ -47,9 +47,9 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_variable/bnclient/bnclient_gateway_ip_v4_address.hpp"
+#include "cxx/game_variable/bnclient/bnclient_gateway_ip_v4_address.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "../../backend/game_address_table.hpp"
 
 namespace d2::bnclient {

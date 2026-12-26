@@ -49,7 +49,7 @@
 #include <cstddef>
 #include <string_view>
 
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2::d2se::intern::game_version {
 

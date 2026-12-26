@@ -46,12 +46,12 @@
 #ifndef SGD2MAPI_CXX_HELPER_D2_DRAW_CEL_OPTIONS_HPP_
 #define SGD2MAPI_CXX_HELPER_D2_DRAW_CEL_OPTIONS_HPP_
 
-#include "../game_constant/d2_draw_effect.hpp"
-#include "../game_constant/d2_text_color.hpp"
-#include "../game_constant/d2_text_font.hpp"
+#include "cxx/game_constant/d2_draw_effect.hpp"
+#include "cxx/game_constant/d2_text_color.hpp"
+#include "cxx/game_constant/d2_text_font.hpp"
 #include "rgba_32bit_color.hpp"
 
-#include "../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -90,5 +90,5 @@ struct DrawTextOptions {
 
 } // namespace d2
 
-#include "../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_HELPER_D2_DRAW_CEL_OPTIONS_HPP_

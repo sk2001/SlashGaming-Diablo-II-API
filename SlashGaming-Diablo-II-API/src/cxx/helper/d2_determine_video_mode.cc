@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../include/cxx/helper/d2_determine_video_mode.hpp"
+#include "cxx/helper/d2_determine_video_mode.hpp"
 
 #include <windows.h>
 
@@ -54,7 +54,7 @@
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../../include/cxx/game_executable.hpp"
+#include "cxx/game_executable.hpp"
 #include "../backend/d2se/d2se_ini.hpp"
 
 namespace d2 {

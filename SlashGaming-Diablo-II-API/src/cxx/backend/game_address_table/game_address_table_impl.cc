@@ -48,7 +48,9 @@
 #include <algorithm>
 #include <array>
 
-#include "../../../../include/cxx/game_version.hpp"
+#include <sgd2mapi_error.h>
+
+#include "cxx/game_version.hpp"
 #include "game_address_locator/game_address_locator.hpp"
 #include "game_address_locator/game_exported_name_locator.hpp"
 #include "game_address_locator/game_offset_locator.hpp"
@@ -635,6 +637,14 @@ GameAddressTable LoadGameAddressTable() {
       return ::std::pair(
           kGameAddressTable_Lod1_14D.data(),
           kGameAddressTable_Lod1_14D.size()
+      );
+    }
+
+    default: {
+      ::Mapi_ExitOnConstantMappingError(
+          __FILEW__,
+          __LINE__,
+          static_cast<int>(::d2::game_version::GetRunning())
       );
     }
   }

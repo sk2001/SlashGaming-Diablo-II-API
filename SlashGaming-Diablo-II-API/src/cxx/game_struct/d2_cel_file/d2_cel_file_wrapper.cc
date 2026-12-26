@@ -43,16 +43,16 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_cel_file/d2_cel_file_wrapper.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_wrapper.hpp"
 
 #include <windows.h>
 #include <vector>
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>
-#include "../../../../include/cxx/game_function/d2gfx/d2gfx_draw_cel_context.hpp"
-#include "../../../../include/cxx/game_struct/d2_cel/d2_cel_view.hpp"
-#include "../../../../include/cxx/game_struct/d2_cel_context/d2_cel_context_api.hpp"
+#include "cxx/game_function/d2gfx/d2gfx_draw_cel_context.hpp"
+#include "cxx/game_struct/d2_cel/d2_cel_view.hpp"
+#include "cxx/game_struct/d2_cel_context/d2_cel_context_api.hpp"
 
 namespace d2 {
 

@@ -46,10 +46,10 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_LOAD_CEL_FILE_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_LOAD_CEL_FILE_HPP_
 
-#include "../../game_bool.hpp"
-#include "../../game_struct/d2_cel_file/d2_cel_file_struct.hpp"
+#include "cxx/game_bool.hpp"
+#include "cxx/game_struct/d2_cel_file/d2_cel_file_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -65,5 +65,5 @@ DLLEXPORT CelFile_1_00* LoadCelFile_1_00(
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_LOAD_CEL_FILE_HPP_

@@ -51,7 +51,7 @@
 
 #include "d2_positional_rectangle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -161,5 +161,5 @@ class DLLEXPORT PositionalRectangle_View {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_POSITIONAL_RECTANGLE_D2_POSITIONAL_RECTANGLE_VIEW_HPP_

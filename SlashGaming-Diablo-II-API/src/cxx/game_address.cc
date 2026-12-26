@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../include/cxx/game_address.hpp"
+#include "cxx/game_address.hpp"
 
 #include <windows.h>
 

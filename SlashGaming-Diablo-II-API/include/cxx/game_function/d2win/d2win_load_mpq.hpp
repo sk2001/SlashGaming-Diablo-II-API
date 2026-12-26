@@ -48,10 +48,10 @@
 
 #include <cstdint>
 
-#include "../../game_bool.hpp"
-#include "../../game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_struct.hpp"
+#include "cxx/game_bool.hpp"
+#include "cxx/game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2win {
 
@@ -107,5 +107,5 @@ DLLEXPORT MpqArchiveHandle_1_00* LoadMpq_1_14A(
 
 } // namespace d2::d2win
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2WIN_D2WIN_LOAD_MPQ_HPP_

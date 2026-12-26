@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../include/cxx/game_executable.hpp"
+#include "cxx/game_executable.hpp"
 
 #include <windows.h>
 
@@ -52,7 +52,7 @@
 
 #include <wchar.h>
 #include <sgd2mapi_error.h>
-#include "../../include/cxx/file/file_version_info.hpp"
+#include "cxx/file/file_version_info.hpp"
 #include "backend/d2se/d2se_file_signature.hpp"
 
 namespace mapi::game_executable {

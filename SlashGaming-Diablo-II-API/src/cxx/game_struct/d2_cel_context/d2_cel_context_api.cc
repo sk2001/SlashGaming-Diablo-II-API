@@ -43,9 +43,9 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_cel_context/d2_cel_context_api.hpp"
+#include "cxx/game_struct/d2_cel_context/d2_cel_context_api.hpp"
 
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2 {
 

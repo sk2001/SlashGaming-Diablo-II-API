@@ -48,7 +48,7 @@
 
 #include <cstdint>
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2gdi {
 
@@ -62,5 +62,5 @@ DLLEXPORT void SetBitBlockWidth_1_00(std::int32_t width);
 
 } // namespace d2::d2gdi
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_D2GDI_D2GDI_BIT_BLOCK_WIDTH_HPP_

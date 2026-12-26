@@ -46,10 +46,10 @@
 #ifndef SGD2MAPI_CXX_GAME_FUNCTION_D2CMP_D2CMP_GET_CEL_FROM_CEL_CONTEXT_HPP_
 #define SGD2MAPI_CXX_GAME_FUNCTION_D2CMP_D2CMP_GET_CEL_FROM_CEL_CONTEXT_HPP_
 
-#include "../../game_struct/d2_cel/d2_cel_struct.hpp"
-#include "../../game_struct/d2_cel_context/d2_cel_context_struct.hpp"
+#include "cxx/game_struct/d2_cel/d2_cel_struct.hpp"
+#include "cxx/game_struct/d2_cel_context/d2_cel_context_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2cmp {
 
@@ -63,5 +63,5 @@ DLLEXPORT Cel_1_00* GetCelFromCelContext_1_13C(CelContext_1_13C* cel_context);
 
 } // namespace d2::d2cmp
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2CMP_D2CMP_GET_CEL_FROM_CEL_CONTEXT_HPP_

@@ -47,7 +47,7 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../include/cxx/game_constant/d2_draw_effect.hpp"
+#include "cxx/game_constant/d2_draw_effect.hpp"
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>

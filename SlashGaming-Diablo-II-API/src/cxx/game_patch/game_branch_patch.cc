@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../include/cxx/game_patch.hpp"
+#include "cxx/game_patch.hpp"
 
 #include <sgd2mapi_error.h>
 #include <wchar.h>

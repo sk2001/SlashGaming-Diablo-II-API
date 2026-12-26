@@ -48,12 +48,12 @@
 
 #include <cstdint>
 
-#include "../../game_bool.hpp"
-#include "../../game_constant/d2_draw_effect.hpp"
-#include "../../game_struct/d2_cel_context/d2_cel_context_struct.hpp"
-#include "../../game_undefined.hpp"
+#include "cxx/game_bool.hpp"
+#include "cxx/game_constant/d2_draw_effect.hpp"
+#include "cxx/game_struct/d2_cel_context/d2_cel_context_struct.hpp"
+#include "cxx/game_undefined.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2gfx {
 
@@ -95,5 +95,5 @@ DLLEXPORT mapi::bool32 DrawCelContext_1_13C(
 
 } // namespace d2::d2gfx
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2GFX_D2GFX_DRAW_CEL_CONTEXT_HPP_

@@ -43,10 +43,10 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_api.hpp"
+#include "cxx/game_struct/d2_mpq_archive_handle/d2_mpq_archive_handle_api.hpp"
 
-#include "../../../../include/cxx/game_function/d2win_function.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_function/d2win_function.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2 {
 

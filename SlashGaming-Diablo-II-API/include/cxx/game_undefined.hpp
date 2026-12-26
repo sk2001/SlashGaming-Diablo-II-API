@@ -49,7 +49,7 @@
 #include <cstdint>
 #include <variant>
 
-#include "../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace mapi {
 
@@ -78,5 +78,5 @@ DLL_TEMPL_EXTERN template class DLLEXPORT std::variant<const Undefined*>;
 
 } // namespace mapi
 
-#include "../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGMAPI_CXX_GAME_UNDEFINED_HPP_

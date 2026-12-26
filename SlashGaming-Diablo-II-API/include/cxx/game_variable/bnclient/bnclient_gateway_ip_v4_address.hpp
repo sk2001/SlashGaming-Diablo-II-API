@@ -46,7 +46,7 @@
 #ifndef SGD2MAPI_CXX_GAME_VARIABLE_BNCLIENT_BNCLIENT_GATEWAY_IPV4_ADDRESS_HPP_
 #define SGD2MAPI_CXX_GAME_VARIABLE_BNCLIENT_BNCLIENT_GATEWAY_IPV4_ADDRESS_HPP_
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::bnclient {
 
@@ -56,5 +56,5 @@ DLLEXPORT char* GetGatewayIpV4Address_1_00();
 
 } // namespace d2::bnclient
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_VARIABLE_BNCLIENT_BNCLIENT_GATEWAY_IPV4_ADDRESS_HPP_

@@ -46,7 +46,7 @@
 #ifndef SGMAPI_CXX_BACKEND_GAME_VERSION_GAME_VERSION_FILE_VERSION_HPP_
 #define SGMAPI_CXX_BACKEND_GAME_VERSION_GAME_VERSION_FILE_VERSION_HPP_
 
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/game_version.hpp"
 
 namespace d2::intern::file_version {
 

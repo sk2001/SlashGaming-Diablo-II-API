@@ -48,9 +48,9 @@
 
 #include <cstdint>
 
-#include "../../game_struct/d2_positional_rectangle/d2_positional_rectangle_struct.hpp"
+#include "cxx/game_struct/d2_positional_rectangle/d2_positional_rectangle_struct.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2::d2common {
 
@@ -76,5 +76,5 @@ DLLEXPORT void GetGlobalBeltSlotPosition_1_07(
 
 } // namespace d2::d2common
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_FUNCTION_D2COMMON_D2COMMON_GET_GLOBAL_BELT_SLOT_POSITION_HPP_

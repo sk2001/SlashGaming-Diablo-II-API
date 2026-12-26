@@ -43,7 +43,7 @@
  *  work.
  */
 
-#include "../../../../include/cxx/game_struct/d2_cel/d2_cel_wrapper.hpp"
+#include "cxx/game_struct/d2_cel/d2_cel_wrapper.hpp"
 
 namespace d2 {
 

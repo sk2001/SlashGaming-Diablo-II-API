@@ -52,7 +52,7 @@
 
 #include "default_game_library.hpp"
 
-#include "../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace mapi {
 
@@ -141,6 +141,6 @@ class DLLEXPORT GameAddress {
 
 } // namespace mapi
 
-#include "../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 
 #endif // SGMAPI_CXX_GAME_ADDRESS_HPP_

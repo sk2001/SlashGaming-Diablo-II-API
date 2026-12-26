@@ -48,12 +48,12 @@
 
 #include <cstddef>
 
-#include "../d2_positional_rectangle/d2_positional_rectangle_view.hpp"
-#include "../d2_positional_rectangle/d2_positional_rectangle_wrapper.hpp"
+#include "cxx/game_struct/d2_positional_rectangle/d2_positional_rectangle_view.hpp"
+#include "cxx/game_struct/d2_positional_rectangle/d2_positional_rectangle_wrapper.hpp"
 #include "d2_belt_record_struct.hpp"
 #include "d2_belt_record_view.hpp"
 
-#include "../../../dllexport_define.inc"
+#include "dllexport_define.inc"
 
 namespace d2 {
 
@@ -188,5 +188,5 @@ class DLLEXPORT BeltRecord_Wrapper {
 
 } // namespace d2
 
-#include "../../../dllexport_undefine.inc"
+#include "dllexport_undefine.inc"
 #endif // SGD2MAPI_CXX_GAME_STRUCT_D2_BELT_RECORD_D2_BELT_RECORD_WRAPPER_HPP_

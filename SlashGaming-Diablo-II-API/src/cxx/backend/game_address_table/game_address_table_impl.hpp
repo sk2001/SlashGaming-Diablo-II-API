@@ -51,7 +51,7 @@
 #include <utility>
 #include <variant>
 
-#include "../../../../include/cxx/default_game_library.hpp"
+#include "cxx/default_game_library.hpp"
 #include "game_address_locator/game_address_locator.hpp"
 
 namespace mapi {

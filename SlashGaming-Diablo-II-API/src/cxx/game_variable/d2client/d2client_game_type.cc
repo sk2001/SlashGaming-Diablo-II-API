@@ -47,10 +47,10 @@
  * Latest supported version: 1.14D
  */
 
-#include "../../../../include/cxx/game_variable/d2client/d2client_game_type.hpp"
+#include "cxx/game_variable/d2client/d2client_game_type.hpp"
 
-#include "../../../../include/cxx/default_game_library.hpp"
-#include "../../../../include/cxx/game_version.hpp"
+#include "cxx/default_game_library.hpp"
+#include "cxx/game_version.hpp"
 #include "../../backend/game_address_table.hpp"
 
 namespace d2::d2client {
